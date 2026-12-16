@@ -26,6 +26,7 @@ import { modernWickerKickoffV2 } from "@/lib/kickoff/modern-wicker-v2";
 import { nurtured9KickoffV2 } from "@/lib/kickoff/nurtured-9-v2";
 import { originalClearBraKickoffV2 } from "@/lib/kickoff/original-clear-bra-v2";
 import { penelopeKickoffV2 } from "@/lib/kickoff/penelope-v2";
+import { productionComponentsKickoffV2 } from "@/lib/kickoff/production-components-v2";
 import { racePartsSolutionsKickoffV2 } from "@/lib/kickoff/race-parts-solutions-v2";
 import { raiseThemWellKickoffV2 } from "@/lib/kickoff/raise-them-well-v2";
 import { rigOutfittersKickoffV2 } from "@/lib/kickoff/rig-outfitters-v2";
@@ -325,6 +326,12 @@ export const deliverables: DeliverableEntry[] = [
   fromKickoff(penelopeKickoffV2, {
     href: "/kickoff/penelope/v2",
     periodEnd: "2026-10-31",
+  }),
+  fromKickoff(productionComponentsKickoffV2, {
+    href: "/kickoff/production-components/v2",
+    exportHref:
+      "/production-components/2026/december/production-components-seo-strategy-kickoff-december-2026.html",
+    periodEnd: "2027-02-28",
   }),
   fromKickoff(racePartsSolutionsKickoffV2, {
     href: "/kickoff/race-parts-solutions/v2",

@@ -177,7 +177,7 @@ A third category of deliverable, separate from both LLM pipelines and the direct
 |---|---|---|---|
 | Monthly SEO story reports | `/reports/{client}/{period}` | `src/lib/reports/*.ts` typed by `reports/types.ts` | `components/reports/storytelling/*` via `SeoStoryReport` |
 | Revenue reports | `/reports/sportsdisplays/may-jul-2026` | `reports/revenue-types.ts` | `components/reports/revenue/*` |
-| Kickoff decks | `/kickoff/{client}/v2` — 21 of them; `/kickoff/sportsdisplays` is the one exception, serving v2 data from a non-`/v2` path because the link is already out with the client | `src/lib/kickoff/*.ts`, all typed by `kickoff/v2-types.ts` (`toico.ts` holds the shared findings/roadmap data `toico-v2.ts` derives from) | `components/kickoff/v2/*` |
+| Kickoff decks | `/kickoff/{client}/v2` — 22 of them; `/kickoff/sportsdisplays` is the one exception, serving v2 data from a non-`/v2` path because the link is already out with the client | `src/lib/kickoff/*.ts`, all typed by `kickoff/v2-types.ts` (`toico.ts` holds the shared findings/roadmap data `toico-v2.ts` derives from) | `components/kickoff/v2/*` |
 | **Piping Now audit suite** | `/piping-now-seo-analysis` + 8 children | `src/lib/reports/pipingnow/*.ts` typed by `pipingnow/types.ts` | `components/reports/suite/*` |
 
 **Standalone HTML export** (required since 2026-09-22): every kickoff deck and SEO report ships a self-contained `.html` alongside the live route, committed under `public/<client>/<year>/<month>/` — the same place the audit deliverables already live. With the dev or prod server running:

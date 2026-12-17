@@ -25,6 +25,7 @@ import { mkmPotteryToolsKickoffV2 } from "@/lib/kickoff/mkm-pottery-tools-v2";
 import { modernWickerKickoffV2 } from "@/lib/kickoff/modern-wicker-v2";
 import { nurtured9KickoffV2 } from "@/lib/kickoff/nurtured-9-v2";
 import { originalClearBraKickoffV2 } from "@/lib/kickoff/original-clear-bra-v2";
+import { pedalCommanderKickoffV2 } from "@/lib/kickoff/pedal-commander-v2";
 import { penelopeKickoffV2 } from "@/lib/kickoff/penelope-v2";
 import { productionComponentsKickoffV2 } from "@/lib/kickoff/production-components-v2";
 import { racePartsSolutionsKickoffV2 } from "@/lib/kickoff/race-parts-solutions-v2";
@@ -322,6 +323,12 @@ export const deliverables: DeliverableEntry[] = [
   fromKickoff(originalClearBraKickoffV2, {
     href: "/kickoff/original-clear-bra/v2",
     periodEnd: "2026-11-30",
+  }),
+  fromKickoff(pedalCommanderKickoffV2, {
+    href: "/kickoff/pedal-commander/v2",
+    exportHref:
+      "/pedal-commander/2026/december/pedal-commander-seo-strategy-kickoff-december-2026.html",
+    periodEnd: "2027-03-09",
   }),
   fromKickoff(penelopeKickoffV2, {
     href: "/kickoff/penelope/v2",

@@ -40,7 +40,7 @@ export const productionComponentsKickoffV2: KickoffV2Data = {
     emphasisBullets: [
       "Equipment inquiries come first. Graco meter mix leads, then Fluid Automation, then your other lines on a rolling 90-day plan.",
       "Parts are tracked on their own line, so you always see what the equipment pages bring in.",
-      "We do not target Schmidt presses or consumer Graco products (baby gear, paint sprayers).",
+      "We do not target presses or consumer Graco products (baby gear, paint sprayers).",
     ],
   },
   strategy: {
@@ -253,7 +253,7 @@ export const productionComponentsKickoffV2: KickoffV2Data = {
     decisions: [
       {
         label: "Presses",
-        detail: "Press searches are held out because presses are the Schmidt line. Tell us if any press page is allowed.",
+        detail: "Press searches are held out for now. Tell us if any press page is allowed.",
       },
       {
         label: "Graco finishing",

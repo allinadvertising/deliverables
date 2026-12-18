@@ -253,7 +253,7 @@ export const productionComponentsKickoffV2: KickoffV2Data = {
     decisions: [
       {
         label: "Presses",
-        detail: "Press searches are held out for now. Tell us if any press page is allowed.",
+        detail: "Tell us if you want press searches included.",
       },
       {
         label: "Graco finishing",

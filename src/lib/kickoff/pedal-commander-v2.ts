@@ -6,7 +6,7 @@ export const pedalCommanderKickoffV2: KickoffV2Data = {
   cover: {
     clientName: "Pedal Commander",
     subtitle:
-      "Your organic search plan for the next three months: fix what blocks Google, then make the vehicle product pages win the searches of people who are ready to buy.",
+      "Your organic search plan for the next three months: fix what points Google to the wrong pages, then make the vehicle product pages win the searches of people who are ready to buy.",
   },
   meta: [
     { label: "Period", value: "December 2026 to March 2027" },
@@ -33,7 +33,7 @@ export const pedalCommanderKickoffV2: KickoffV2Data = {
     leadBullets: [
       "The homepage brings 42% of organic revenue and the vehicle product pages 36%. The blog brings 69% of organic visits but only 5.6% of organic revenue.",
       "Buyers search for you by name with their vehicle or model number, like pedal commander ram 1500 or pedal commander pc31. Several of your biggest vehicles sit on page one or two for their own name instead of the top spot.",
-      "A site setting tells Google to ignore every blog article and 30 landing collections, and 847 filter pages compete with the real ones. These go first.",
+      "Canonical tags on every blog article and 30 landing collections point Google to the wrong page, and about 500 filter pages compete with the real ones. These go first.",
       "Shoppers comparing you with Pedal Monster and Roar Pedal, or reading reviews and transmission claims, mostly find other sites' answers today.",
     ],
     emphasis: "Three rules guide the plan:",
@@ -47,27 +47,27 @@ export const pedalCommanderKickoffV2: KickoffV2Data = {
     title: "3 Month Roadmap",
     gridClassName: "lg:grid-cols-3",
     operatingPrinciple:
-      "Fix the settings that hide pages from Google, then make every vehicle page win its own searches, then help the right blog posts send readers to a product.",
+      "Fix the canonical tags that point Google to the wrong pages, then make every vehicle page win its own searches, then help the right blog posts send readers to a product.",
     phases: [
       {
         accent: "gold",
         month: "Month 1 · December 10 to January 10",
         theme: "Fix the base and sharpen the pages that sell",
         objective:
-          "Fix the setting that hides blog articles and landing collections from Google. Build and turn on a redirect map for one-product collections and removed pages. Check the Google tags and record a revenue starting point. Rewrite the titles of the top 25 vehicle products. Write a Find your Pedal Commander page for model numbers, rebuild the Pedal Monster and Roar Pedal comparisons, add a reviews and FAQ page, build a throttle controllers collection, add a clear homepage heading and proof, and write a best settings guide. Replace the 21 small Shopping images before January 31. Merge duplicate blog posts. Deliver the UX and conversion review.",
+          "Fix the canonical tags on blog articles and landing collections. Build and turn on a redirect map for one-product collections and removed pages. Check the Google tags and record a revenue starting point. Rewrite the titles of the top 25 vehicle products. Write a Find your Pedal Commander page for model numbers, rebuild the Pedal Monster and Roar Pedal comparisons, add a reviews and FAQ page, build a throttle controllers collection, add a clear homepage heading and proof, and write a best settings guide. Replace the 21 small Shopping images before January 31. Merge duplicate blog posts. Deliver the UX and conversion review.",
         deliverable:
           "Site settings fixed, redirects live, tag and revenue check, 25 product titles, six new or rebuilt pages, Shopping images, blog merges, UX and conversion review",
         businessOutcome:
-          "Google can read the whole site again, and shoppers who search by vehicle, model number, competitor or reviews land on a page built to sell.",
+          "Google gets a clear signal on every page, and shoppers who search by vehicle, model number, competitor or reviews land on a page built to sell.",
       },
       {
         accent: "blue",
         month: "Month 2 · January 10 to February 10",
         theme: "Product pages and blog posts that lead to a product",
         objective:
-          "Remove the 847 filter pages from Google once the model number page is live. Add FAQ and comparison blocks to the product page and fix the mobile layout so Add to Cart shows sooner. Add a vehicle selector and product block to product-related blog posts, and update the first 10 of them.",
+          "Remove the duplicate filter pages from Google once the model number page is live, and keep the ones that rank. Add FAQ and comparison blocks to the product page and fix the mobile layout so Add to Cart shows sooner. Add a vehicle selector and product block to product-related blog posts, and update the first 10 of them.",
         deliverable:
-          "Filter pages removed from Google, stronger product page template, vehicle selector on blog posts, 10 posts updated",
+          "Duplicate filter pages removed from Google, stronger product page template, vehicle selector on blog posts, 10 posts updated",
         businessOutcome:
           "Product pages answer buyers' questions on the page, and blog readers can reach the right product in one click.",
       },
@@ -91,15 +91,15 @@ export const pedalCommanderKickoffV2: KickoffV2Data = {
     items: [
       {
         number: "01",
-        title: "Let Google read the blog and landing collections again",
-        businessObjective: "Stop hiding pages from Google before anything new is built.",
+        title: "Point Google to the right blog and collection pages",
+        businessObjective: "Give Google the right page signals before anything new is built.",
         evidence:
-          "Every blog article and 30 landing collections tell Google to look at another page instead. 847 filter pages are open to Google and compete with the real ones.",
-        volume: "About 1,800 pages affected",
+          "Every blog article and 30 landing collections tell Google to look at another page instead. About 500 filter pages are open to Google and compete with the real ones.",
+        volume: "About 1,500 pages affected",
         scopeImpact: "Settings fixed in Month 1, filter pages in Month 2",
         expectedImpact: "Google reads and ranks the pages you actually want shoppers to find.",
         recommendedAction:
-          "Our developer fixes the theme setting for articles and collections. Filter pages come out of Google once the model number page exists.",
+          "Our developer fixes the theme setting for articles and collections. Duplicate filter pages come out of Google once the model number page exists.",
         status: "First priority · Month 1",
       },
       {
